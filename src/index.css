@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    /* font family */
+    --font-playfair-display: "Playfair Display", Georgia, serif;
+    --font-montserrat: "Montserrat", sans-serif;
+
+    /* color */
+    --color-background: #FFF8F0;
+    --color-seashell: #FFF8F0;
+    --color-background2: oklch(14.5% 0 0);
+    --color-soft-orange: #DD9E59;
+    --color-golden-chestnut: #C08552;
+    --color-sandstone: #C9996B;
+    --color-brown-coffee: #4B2E2B;
+    --color-blue-gray: #D1D5DC;
+    --color-green-glint: #DCF0C3;
+    --color-ginger-clay: #8C5A3C;
+    --color-vanilla-cream: #F0D8A1;
+    --color-camel: #A47251;
+}
